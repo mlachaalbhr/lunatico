@@ -1,0 +1,7 @@
+# Banco de preguntas sin codificar: nunca se sube
+lunatico-base-de-datos-70k.json
+*.json
+!vercel.json
+.claude/
+.DS_Store
+.vercel
